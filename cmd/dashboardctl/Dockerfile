@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM ghcr.io/jdx/mise:2026.11.15-debian@sha256:4b05b10dd18507d895a0e8eb6db1a0bd160809dbb288b04914ce1b22dbdd40a9 AS builder
+FROM --platform=$BUILDPLATFORM ghcr.io/jdx/mise:2026.11.16-debian@sha256:6aa9411a8857560b6c05f167210776c456853aecd9bb8b041ff8fcb766ff3ffc AS builder
 WORKDIR /src
 
 COPY mise.toml ./
