@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.3.1](https://github.com/cloudpunks/dashboardctl/compare/v2.3.0...v2.3.1) (2026-11-30)
+
+* automated release update [skip ci] ([92ffc3f](https://github.com/cloudpunks/dashboardctl/commit/92ffc3f0469d8ec024b447857eaa36f6529872cf))
+
+### Dependencies
+
+* **patch:** update dependency cosign to v3.1.5 ([#63](https://github.com/cloudpunks/dashboardctl/issues/63)) ([fb273dc](https://github.com/cloudpunks/dashboardctl/commit/fb273dc22ad7674d48c596008fdf6f459d497ec0))
+* **patch:** update dependency cosign to v3.1.6 ([#65](https://github.com/cloudpunks/dashboardctl/issues/65)) ([ca3c581](https://github.com/cloudpunks/dashboardctl/commit/ca3c58132d471b991554b620c778688046e39f2f))
+* **patch:** update dependency prek to v0.5.12 ([#66](https://github.com/cloudpunks/dashboardctl/issues/66)) ([2414893](https://github.com/cloudpunks/dashboardctl/commit/241489350d9001f96e5f7f0392f9737074a72724))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.11.13 ([#62](https://github.com/cloudpunks/dashboardctl/issues/62)) ([4d89b4f](https://github.com/cloudpunks/dashboardctl/commit/4d89b4f1266256606753edf34971bc44f6bc9a0b))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.11.14 ([#64](https://github.com/cloudpunks/dashboardctl/issues/64)) ([86e9c13](https://github.com/cloudpunks/dashboardctl/commit/86e9c133e64fc88470f8c5ae9ab2cb6a0172350e))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.11.15 ([#67](https://github.com/cloudpunks/dashboardctl/issues/67)) ([50fe3e5](https://github.com/cloudpunks/dashboardctl/commit/50fe3e5a39a813c096498b5540b230099b42e8d1))
+
 ## [2.3.0](https://github.com/cloudpunks/dashboardctl/compare/v2.2.0...v2.3.0) (2026-11-23)
 
 * add standard editorconfig to repo ([98df44f](https://github.com/cloudpunks/dashboardctl/commit/98df44f114e718392f1a2f1a7356f2b514b402bf))
