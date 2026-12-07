@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.4.0](https://github.com/cloudpunks/dashboardctl/compare/v2.3.1...v2.4.0) (2026-12-07)
+
+* automated release update [skip ci] ([103f7df](https://github.com/cloudpunks/dashboardctl/commit/103f7df0494da11698d01e379d11de9dca64430d))
+
+### Dependencies
+
+* **minor:** update dependency hugo to v0.171.0 ([#69](https://github.com/cloudpunks/dashboardctl/issues/69)) ([34bc85a](https://github.com/cloudpunks/dashboardctl/commit/34bc85abaa3104ad7f3ce630a56156eba72f4b05))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.11.16 ([#68](https://github.com/cloudpunks/dashboardctl/issues/68)) ([e5bb668](https://github.com/cloudpunks/dashboardctl/commit/e5bb668abe268e5982d56a5b09e6f56d0b721e90))
+
 ## [2.3.1](https://github.com/cloudpunks/dashboardctl/compare/v2.3.0...v2.3.1) (2026-11-30)
 
 * automated release update [skip ci] ([92ffc3f](https://github.com/cloudpunks/dashboardctl/commit/92ffc3f0469d8ec024b447857eaa36f6529872cf))
