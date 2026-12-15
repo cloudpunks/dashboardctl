@@ -8,7 +8,7 @@ goreleaser = "2.20.6"
 hugo = "0.172.3"
 node = "26"
 prek = "0.6.1"
-task = "3.54.0"
+task = "3.55.0"
 
 "github:sass/dart-sass" = "1.109.0"
 
