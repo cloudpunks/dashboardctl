@@ -10,7 +10,7 @@ node = "26"
 prek = "0.5.12"
 task = "3.54.0"
 
-"github:sass/dart-sass" = "1.108.2"
+"github:sass/dart-sass" = "1.109.0"
 
 [env]
 DASHBOARDCTL_LOG_LEVEL = "debug"
