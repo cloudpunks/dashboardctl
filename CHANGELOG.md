@@ -1,5 +1,34 @@
 # Changelog
 
+## [3.0.0](https://github.com/cloudpunks/dashboardctl/compare/v2.4.0...v3.0.0) (2026-12-21)
+
+* automated release update [skip ci] ([43a6987](https://github.com/cloudpunks/dashboardctl/commit/43a69876e646258dcfc17ffd43acf9f2e5954dda))
+* automated release update [skip ci] ([58814d4](https://github.com/cloudpunks/dashboardctl/commit/58814d42e869591817e266dfe5747bb8493150a0))
+
+### Dependencies
+
+* **major:** update dependency github:sass/dart-sass to v2 ([#84](https://github.com/cloudpunks/dashboardctl/issues/84)) ([8f5f302](https://github.com/cloudpunks/dashboardctl/commit/8f5f302a3d6b513a1e90aa6c801b36d402242122))
+* **minor:** update alpine docker tag to v3.25 ([#73](https://github.com/cloudpunks/dashboardctl/issues/73)) ([4f5f23c](https://github.com/cloudpunks/dashboardctl/commit/4f5f23c4d3fe796cd007195c76a8d33dd1d1251e))
+* **minor:** update dependency github:sass/dart-sass to v1.109.0 ([9382296](https://github.com/cloudpunks/dashboardctl/commit/93822965726a04dd7b566fc1a9df27083e2043ab))
+* **minor:** update dependency github:sass/dart-sass to v2.1.0 ([#87](https://github.com/cloudpunks/dashboardctl/issues/87)) ([36ab8e8](https://github.com/cloudpunks/dashboardctl/commit/36ab8e88b0a8f76f477533d86e6d737beed8582e))
+* **minor:** update dependency github:sass/dart-sass to v2.2.0 ([#90](https://github.com/cloudpunks/dashboardctl/issues/90)) ([737aad5](https://github.com/cloudpunks/dashboardctl/commit/737aad5c6464da9681751be07c1aa3760eb26974))
+* **minor:** update dependency golangci-lint to v2.16.0 ([#75](https://github.com/cloudpunks/dashboardctl/issues/75)) ([0eacab2](https://github.com/cloudpunks/dashboardctl/commit/0eacab298349cadc6f4c629babe4de6d865fa441))
+* **minor:** update dependency hugo to v0.172.3 ([065c534](https://github.com/cloudpunks/dashboardctl/commit/065c53428d4baea6175740f336f96b53ef835126))
+* **minor:** update dependency prek to v0.6.1 ([877556e](https://github.com/cloudpunks/dashboardctl/commit/877556e33f5c996f129b609d7ac6d58792b50307))
+* **minor:** update dependency task to v3.55.0 ([65cf2c6](https://github.com/cloudpunks/dashboardctl/commit/65cf2c64bd28e077b023138bf68292bd4a94e682))
+* **minor:** update ghcr.io/jdx/mise docker tag to v2026.12.7 ([#79](https://github.com/cloudpunks/dashboardctl/issues/79)) ([0cffe40](https://github.com/cloudpunks/dashboardctl/commit/0cffe408ca4c88263c83243fb1b1088a4a5ee405))
+* **patch:** update alpine:3.25 docker digest to deacde4 ([#82](https://github.com/cloudpunks/dashboardctl/issues/82)) ([d6668ec](https://github.com/cloudpunks/dashboardctl/commit/d6668ec5741d031965812b0afb7879e932ab3d26))
+* **patch:** update dependency cosign to v3.1.7 ([#85](https://github.com/cloudpunks/dashboardctl/issues/85)) ([c8c86ff](https://github.com/cloudpunks/dashboardctl/commit/c8c86ff69390eedda3c577abe774df2f30215827))
+* **patch:** update dependency go to v1.27.5 ([#71](https://github.com/cloudpunks/dashboardctl/issues/71)) ([64ffcc9](https://github.com/cloudpunks/dashboardctl/commit/64ffcc9efbe5ebdc105b4a7c3c719d0959102732))
+* **patch:** update dependency goreleaser to v2.20.6 ([#72](https://github.com/cloudpunks/dashboardctl/issues/72)) ([410ef52](https://github.com/cloudpunks/dashboardctl/commit/410ef5216b4980fbad6524c68f3fb3ab8dffa9e5))
+* **patch:** update dependency hugo to v0.172.4 ([#88](https://github.com/cloudpunks/dashboardctl/issues/88)) ([b7d6b3c](https://github.com/cloudpunks/dashboardctl/commit/b7d6b3c2c31b54cd2b1f98eee5f6dedb2f1f9c4c))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.10 ([#83](https://github.com/cloudpunks/dashboardctl/issues/83)) ([b0b59a9](https://github.com/cloudpunks/dashboardctl/commit/b0b59a92e67ff0b05c93753d9b2a594b68136f61))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.11 ([#86](https://github.com/cloudpunks/dashboardctl/issues/86)) ([79daf9f](https://github.com/cloudpunks/dashboardctl/commit/79daf9f4b8572fcdfa077544cd4306cfdb2a9921))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.12 ([#89](https://github.com/cloudpunks/dashboardctl/issues/89)) ([7b7b142](https://github.com/cloudpunks/dashboardctl/commit/7b7b1429e774d9838630d1c595195adb06045127))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.13 ([#91](https://github.com/cloudpunks/dashboardctl/issues/91)) ([748046c](https://github.com/cloudpunks/dashboardctl/commit/748046c684f459dcc5c05934217557963cb69e1a))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.14 ([#92](https://github.com/cloudpunks/dashboardctl/issues/92)) ([3ae72fd](https://github.com/cloudpunks/dashboardctl/commit/3ae72fdde200b804577b2e6637e763bc7d69ba8d))
+* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.9 ([#81](https://github.com/cloudpunks/dashboardctl/issues/81)) ([17ab519](https://github.com/cloudpunks/dashboardctl/commit/17ab5196260a4ab63e1a9a55043bc2681dec3c93))
+
 ## [2.4.0](https://github.com/cloudpunks/dashboardctl/compare/v2.3.1...v2.4.0) (2026-12-07)
 
 * automated release update [skip ci] ([103f7df](https://github.com/cloudpunks/dashboardctl/commit/103f7df0494da11698d01e379d11de9dca64430d))
